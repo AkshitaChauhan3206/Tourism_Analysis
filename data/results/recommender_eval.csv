@@ -1,0 +1,9 @@
+Test,Method,K,Hit Rate,MRR
+New travellers,Popularity,3,0.5409,0.4111
+New travellers,Profile (mode + country),3,0.5574,0.4375
+New travellers,Popularity,5,0.6573,0.4378
+New travellers,Profile (mode + country),5,0.6894,0.4673
+Returning travellers,Popularity,3,0.6325,0.5213
+Returning travellers,Hybrid (popularity + history),3,0.6473,0.4793
+Returning travellers,Popularity,5,0.7768,0.5547
+Returning travellers,Hybrid (popularity + history),5,0.773,0.5078

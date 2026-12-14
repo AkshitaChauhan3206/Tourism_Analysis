@@ -1,0 +1,6 @@
+Continent,Rows,MAE
+Africa,170,0.72
+America,1659,0.744
+Asia,3168,0.677
+Australia & Oceania,2909,0.69
+Europe,2614,0.725

@@ -1,0 +1,14 @@
+{
+  "classification_best": "LightGBM",
+  "regression_best": "LightGBM",
+  "low_rating_risk": {
+    "ROC AUC": 0.7288,
+    "PR AUC": 0.1911,
+    "Base Rate": 0.0586,
+    "Low ratings caught in top 20% risk": 0.4951
+  },
+  "train_rows": 42410,
+  "test_rows": 10520,
+  "train_users": 26824,
+  "test_users": 6706
+}

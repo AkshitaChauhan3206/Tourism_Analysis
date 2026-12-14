@@ -1,0 +1,6 @@
+Model,CV Macro F1,Accuracy,Precision,Recall,Macro F1,Weighted F1
+Majority Baseline,0.1155,0.4182,0.0836,0.2,0.1179,0.2466
+Logistic Regression,0.3949,0.4882,0.4199,0.4847,0.3945,0.5145
+Random Forest,0.4039,0.5024,0.4112,0.4809,0.4086,0.523
+LightGBM,0.4046,0.4994,0.4252,0.4872,0.4013,0.5228
+XGBoost,0.4028,0.5021,0.4369,0.4856,0.4002,0.5233

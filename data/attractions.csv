@@ -1,0 +1,31 @@
+AttractionId,Attraction,AttractionType,Destination,AttractionAddress,Visits,AvgRating,Satisfied
+369,Kuta Beach - Bali,Beaches,Bali,Kuta,2765,3.4151898734177215,0.52875226039783
+481,Nusa Dua Beach,Beaches,Bali,"Semenanjung Nusa Dua, Nusa Dua 80517 Indonesia",2104,4.275665399239544,0.8341254752851711
+640,Sacred Monkey Forest Sanctuary,Nature & Wildlife Areas,Bali,"Jl. Monkey Forest, Ubud 80571 Indonesia",13198,4.267085922109411,0.8418699803000455
+650,Sanur Beach,Beaches,Bali,Sanur,3044,3.97634691195795,0.7233902759526938
+673,Seminyak Beach,Beaches,Bali,Seminyak,2914,3.800617707618394,0.6557995881949211
+737,Tanah Lot Temple,Religious Sites,Bali,"Kecamatan Kediri, Kabupaten Tabanan, Beraban 82121 Indonesia",3352,4.19480906921241,0.8087708830548926
+748,Tegalalang Rice Terrace,Points of Interest & Landmarks,Bali,"Jalan Raya Ceking, Tegalalang 80517 Indonesia",5815,4.157523645743766,0.7903697334479793
+749,Tegenungan Waterfall,Waterfalls,Bali,"Jl. Raya Tegenungan, Kemenuh, Ubud 80581 Indonesia",2190,3.895433789954338,0.6812785388127854
+824,Uluwatu Temple,Religious Sites,Bali,"Jl. Raya Uluwatu Southern part of Bali, Pecatu 80361 Indonesia",3359,4.219410538850848,0.8285203929740994
+841,Waterbom Bali,Water Parks,Bali,"Jl. Kartika Plaza, Kuta 80361 Indonesia",6429,4.646601337688598,0.9516254471924094
+877,Balekambang Beach,Beaches,Malang,Malang District,36,4.027777777777778,0.6944444444444444
+888,Bromo Tengger Semeru National Park,National Parks,Malang,"Asrikaton - Pakis, Malang 65100 Indonesia",381,4.611548556430447,0.9343832020997376
+897,Coban Rondo Waterfall,Waterfalls,Malang,Malang District,55,3.963636363636364,0.6545454545454545
+913,Goa Cina Beach,Beaches,Malang,"Dusun Trowotratih, Desa Sitiarjo Kecamatan Sumbermanjing Wetan, Malang 65111 Indonesia",54,4.092592592592593,0.7962962962962963
+920,Jodipan Colorful Village,Neighborhoods,Malang,"Gang 1 Jodipan, Kesatrian, Kec. Blimbing, Malang 65126 Indonesia",44,4.318181818181818,0.8409090909090909
+928,Khayangan Reflexology & Massage,Spas,Malang,Malang,28,4.571428571428571,0.9285714285714286
+937,Malang City Square,Points of Interest & Landmarks,Malang,"Jl. Merdeka Utara, Malang 65119 Indonesia",64,3.578125,0.5625
+947,Mount Semeru Volcano,Volcanos,Malang,Malang Lumajang,83,4.698795180722891,0.963855421686747
+949,Museum Malang Tempo Doeloe,Speciality Museums,Malang,"Jl. Gajahmada no. 2, Malang 65119 Indonesia",31,4.032258064516129,0.7741935483870968
+975,Sempu Island,Nature & Wildlife Areas,Malang,"Sumber Manjing Wetan, Malang 65111 Indonesia",53,4.2075471698113205,0.8490566037735849
+1133,Jomblang Cave,Caverns & Caves,Yogyakarta,"Jetis Wetan, Pacarejo, Semanu 55581 Indonesia",135,4.503703703703704,0.8962962962962963
+1137,Kalibiru National Park,National Parks,Yogyakarta,Kulon Progo,130,3.8461538461538463,0.6923076923076923
+1166,Malioboro Road,Flea & Street Markets,Yogyakarta,Yogyakarta,1324,3.869335347432024,0.6835347432024169
+1171,Merapi Volcano,Volcanos,Yogyakarta,Yogyakarta,2235,4.079194630872483,0.7592841163310962
+1220,Ramayana Ballet at Prambanan,Ballets,Yogyakarta,Sleman,377,4.180371352785146,0.7957559681697612
+1225,Ratu Boko Temple,Ancient Ruins,Yogyakarta,Yogyakarta,204,3.9362745098039214,0.7450980392156863
+1238,Sewu Temple,Ancient Ruins,Yogyakarta,Yogyakarta,377,4.1246684350132625,0.7851458885941645
+1278,Ullen Sentalu Museum,History Museums,Yogyakarta,"Jl. Boyong Taman Wisata, 55581 Indonesia",978,4.2566462167689165,0.8404907975460123
+1280,Water Castle (Tamansari),Points of Interest & Landmarks,Yogyakarta,"Jl. Taman, 55133 Indonesia",373,3.8150134048257374,0.6729222520107239
+1297,Yogyakarta Palace,Historic Sites,Yogyakarta,Yogyakarta,798,3.5388471177944862,0.525062656641604

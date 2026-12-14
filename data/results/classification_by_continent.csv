@@ -1,0 +1,6 @@
+Continent,Rows,Accuracy
+Africa,170,0.571
+America,1659,0.403
+Asia,3168,0.42
+Australia & Oceania,2909,0.56
+Europe,2614,0.586
