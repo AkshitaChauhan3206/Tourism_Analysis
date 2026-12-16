@@ -114,9 +114,10 @@ with tabs[0]:
         fig.update_layout(showlegend=False, yaxis_tickformat=".0%")
         st.plotly_chart(ui.style(fig, 340), width="stretch")
 
-    ui.section("Year by month heatmap", "Darker means fewer visits. Use it to spot quiet periods.")
+    ui.section("Year by month heatmap", "The number in each box is the visit count. Darker means fewer visits.")
     h = f.pivot_table(index="VisitYear", columns="VisitMonth", values="Rating", aggfunc="size").reindex(columns=range(1, 13))
-    fig = px.imshow(h.values, x=MONTHS, y=h.index.astype(str), color_continuous_scale=ui.SCALE, aspect="auto", labels=dict(color="Visits"))
+    fig = px.imshow(h.values, x=MONTHS, y=h.index.astype(str), text_auto=",d", color_continuous_scale=ui.SCALE, aspect="auto", labels=dict(color="Visits"))
+    fig.update_traces(textfont_size=11)
     st.plotly_chart(ui.style(fig, 330), width="stretch")
 
 # ------------------------------------------------------------------ markets
@@ -148,9 +149,10 @@ with tabs[1]:
         fig = px.sunburst(sun, path=["Continent", "Region", "Country"], values="Visits", color="Continent", color_discrete_sequence=ui.PALETTE)
         st.plotly_chart(ui.style(fig, 420), width="stretch")
 
-    ui.section("When each continent travels", "Each column adds up to 100%. Bright cells are that continent's peak months.")
+    ui.section("When each continent travels", "Each row adds up to 100%. The number in each box is the share of that continent's visits in the month.")
     p = pd.crosstab(f.Continent, f.VisitMonth, normalize="index").reindex(columns=range(1, 13))
-    fig = px.imshow(p.values, x=MONTHS, y=p.index, color_continuous_scale=ui.SCALE, aspect="auto", labels=dict(color="Share"))
+    fig = px.imshow(p.values, x=MONTHS, y=p.index, text_auto=".0%", color_continuous_scale=ui.SCALE, aspect="auto", labels=dict(color="Share"))
+    fig.update_traces(textfont_size=11)
     st.plotly_chart(ui.style(fig, 300), width="stretch")
 
 # ------------------------------------------------------------------ attractions
