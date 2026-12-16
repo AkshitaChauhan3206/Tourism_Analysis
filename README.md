@@ -83,7 +83,7 @@ Python, pandas, NumPy, scikit-learn, LightGBM, XGBoost, Plotly, Streamlit, Matpl
 1. Download or clone the repository:
    ```
    git clone https://github.com/AkshitaChauhan3206/Tourism_Analysis.git
-   cd tourism-experience-analysis
+   cd Tourism_Analysis
    ```
 2. Install the libraries:
    ```
